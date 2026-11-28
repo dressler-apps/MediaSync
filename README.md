@@ -1,6 +1,6 @@
 # MediaSync
 
-Medien von Drohne, Kamera und SD-Karte sortiert importieren – nach Sessions mit Datum, Uhrzeit und Ort, jede Session in ihren eigenen Ordner. Fertige Exporte an Ordner oder Apple Fotos verteilen. Für **macOS** (Apple Silicon) und **Windows 10/11**.
+Programm für **macOS** (Apple Silicon) und **Windows 10/11**: MediaSync holt Fotos, Videos und Begleitdateien aus beliebig vielen Quellen – Drohne, Kamera, SD-Karte, iPhone – und sortiert sie nach **frei einstellbaren Regeln** (Dateityp, Ordner, Datum) in einen Zielordner pro Aufnahme-Session. Die Sessions erkennt es selbst, mit Datum, Uhrzeit und Ort. Fertige Exporte verteilt es an Ordner oder Apple Fotos.
 
 **➜ Website mit Quick Guide und Anleitung: https://dressler-apps.github.io/MediaSync/**
 

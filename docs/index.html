@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MediaSync – Medien von SD-Karten sortiert importieren</title>
-<meta name="description" content="MediaSync importiert Drohnen- und Kameramedien sortiert nach Sessions mit Datum und Ort und verteilt fertige Exporte. Für macOS und Windows.">
+<meta name="description" content="MediaSync holt Fotos und Videos aus vielen Quellen und sortiert sie nach frei einstellbaren Regeln in einen Zielordner pro Aufnahme-Session. Für macOS und Windows.">
 <link rel="stylesheet" href="https://dressler-apps.github.io/assets/site.css">
 <script src="https://dressler-apps.github.io/assets/site.js" defer></script>
 <style>:root{--accent:#2471A3}@media (prefers-color-scheme:dark){:root{--accent:#5DADE2;--accent-ink:#0d1b26}}</style>
@@ -19,9 +19,9 @@
     <div>
       <p class="eyebrow">macOS · Windows · Version v9.12</p>
       <h1>MediaSync</h1>
-      <p class="lead">Medien von Drohne, Kamera und SD-Karte sortiert importieren: MediaSync erkennt die
-      Aufnahme-Sessions auf der Karte, zeigt Datum, Uhrzeit und Ort und kopiert jede Session in ihren eigenen Ordner –
-      Fotos, Videos und Panoramen automatisch getrennt.</p>
+      <p class="lead">MediaSync holt Fotos, Videos und Begleitdateien aus beliebig vielen Quellen – Drohne, Kamera,
+      SD-Karte, iPhone – und sortiert sie nach frei einstellbaren Regeln in einen Zielordner pro Aufnahme-Session.
+      Die Sessions erkennt es selbst, mit Datum, Uhrzeit und Ort.</p>
       <div id="download">
         <a class="btn" href="https://github.com/dressler-apps/MediaSync/releases/latest/download/MediaSync-Mac.zip">⬇ Für Mac <small>Apple Silicon</small></a>
         <a class="btn" href="https://github.com/dressler-apps/MediaSync/releases/latest/download/MediaSync-Windows.zip">⬇ Für Windows <small>10 / 11</small></a>
@@ -34,9 +34,10 @@
 
   <section>
     <div class="grid">
+      <div class="card"><h3>Regeln pro Quelle</h3><p class="muted">Für jede Quelle eigene Regeln nach Dateityp, Ordner oder Datum: Videos nach <code>Video/</code>, Fotos nach <code>Media/</code>, DJI-Panoramen und Hyperlapse in eigene Unterordner, Unnötiges ignorieren. Regeln lassen sich als Vorlagen speichern.</p></div>
+      <div class="card"><h3>Viele Quellen, ein Durchgang</h3><p class="muted">Drohne, Kamera, SD-Karte und iPhone (Mac, per USB) gleichzeitig – jede Quelle optional mit eigenem Ziel.</p></div>
       <div class="card"><h3>Sessions statt Datumsfilter</h3><p class="muted">Alle Aufnahmetage auf der Karte mit Uhrzeit, Anzahl Fotos/Videos, Größe und Ort (GPS). Einfach anhaken.</p></div>
       <div class="card"><h3>Ein Ordner pro Session</h3><p class="muted">Jede Session mit eigenem Datum und Ereignis, z. B. „2026.11.28 Hamburger Hafen“ – mehrere Sessions in einem Durchgang.</p></div>
-      <div class="card"><h3>Automatisch sortiert</h3><p class="muted">Regeln je Quelle: Videos nach <code>Video/</code>, Fotos nach <code>Media/</code>, DJI-Panoramen und Hyperlapse in eigene Unterordner.</p></div>
       <div class="card"><h3>Sicher kopiert</h3><p class="muted">Duplikat-Prüfung, optionales Backup-Ziel, Protokoll jedes Imports; Quelldateien erst danach – auf Wunsch – löschen.</p></div>
       <div class="card"><h3>Export</h3><p class="muted">Fertige Exporte an Ordner, NAS oder (Mac) direkt in ein Apple-Fotos-Album verteilen.</p></div>
       <div class="card"><h3>Lightroom Classic</h3><p class="muted">Legt pro Session einen leeren Lightroom-Katalog im Zielordner an und öffnet den neuesten.</p></div>
