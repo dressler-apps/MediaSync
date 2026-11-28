@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaSync – Medien von SD-Karten sortiert importieren</title>
+<meta name="description" content="MediaSync importiert Drohnen- und Kameramedien sortiert nach Sessions mit Datum und Ort und verteilt fertige Exporte. Für macOS und Windows.">
+<link rel="stylesheet" href="https://dressler-apps.github.io/assets/site.css">
+<script src="https://dressler-apps.github.io/assets/site.js" defer></script>
+<style>:root{--accent:#2471A3}@media (prefers-color-scheme:dark){:root{--accent:#5DADE2;--accent-ink:#0d1b26}}</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="https://dressler-apps.github.io/"><span class="dot"></span>dressler-apps <small>/ MediaSync</small></a>
+  <nav><a href="#download">Download</a><a href="#quickguide">Quick Guide</a><a href="#anleitung">Anleitung</a><a href="#neu">Was ist neu</a><a href="#installation">Installation</a></nav>
+</div></header>
+<main>
+  <div class="hero">
+    <div>
+      <p class="eyebrow">macOS · Windows · Version v9.12</p>
+      <h1>MediaSync</h1>
+      <p class="lead">Medien von Drohne, Kamera und SD-Karte sortiert importieren: MediaSync erkennt die
+      Aufnahme-Sessions auf der Karte, zeigt Datum, Uhrzeit und Ort und kopiert jede Session in ihren eigenen Ordner –
+      Fotos, Videos und Panoramen automatisch getrennt.</p>
+      <div id="download">
+        <a class="btn" href="https://github.com/dressler-apps/MediaSync/releases/latest/download/MediaSync-Mac.zip">⬇ Für Mac <small>Apple Silicon</small></a>
+        <a class="btn" href="https://github.com/dressler-apps/MediaSync/releases/latest/download/MediaSync-Windows.zip">⬇ Für Windows <small>10 / 11</small></a>
+        <a class="btn ghost" href="https://github.com/dressler-apps/MediaSync/releases">Alle Versionen</a>
+      </div>
+      <p class="muted" style="font-size:14px">Kostenlos · Beim ersten Start fragt das System nach – siehe <a href="#installation">Installation</a>.</p>
+    </div>
+    <img class="shot" src="img/mediasync-import.jpg" alt="MediaSync: Import mit Session-Liste, Datum, Ereignis und Vorschau">
+  </div>
+
+  <section>
+    <div class="grid">
+      <div class="card"><h3>Sessions statt Datumsfilter</h3><p class="muted">Alle Aufnahmetage auf der Karte mit Uhrzeit, Anzahl Fotos/Videos, Größe und Ort (GPS). Einfach anhaken.</p></div>
+      <div class="card"><h3>Ein Ordner pro Session</h3><p class="muted">Jede Session mit eigenem Datum und Ereignis, z. B. „2026.11.28 Hamburger Hafen“ – mehrere Sessions in einem Durchgang.</p></div>
+      <div class="card"><h3>Automatisch sortiert</h3><p class="muted">Regeln je Quelle: Videos nach <code>Video/</code>, Fotos nach <code>Media/</code>, DJI-Panoramen und Hyperlapse in eigene Unterordner.</p></div>
+      <div class="card"><h3>Sicher kopiert</h3><p class="muted">Duplikat-Prüfung, optionales Backup-Ziel, Protokoll jedes Imports; Quelldateien erst danach – auf Wunsch – löschen.</p></div>
+      <div class="card"><h3>Export</h3><p class="muted">Fertige Exporte an Ordner, NAS oder (Mac) direkt in ein Apple-Fotos-Album verteilen.</p></div>
+      <div class="card"><h3>Lightroom Classic</h3><p class="muted">Legt pro Session einen leeren Lightroom-Katalog im Zielordner an und öffnet den neuesten.</p></div>
+    </div>
+  </section>
+
+  <section id="quickguide">
+    <h2>Quick Guide</h2>
+    <ol class="steps">
+      <li><b>Installieren</b>ZIP herunterladen, entpacken, MediaSync starten (beim ersten Mal siehe <a href="#installation">Installation</a>).</li>
+      <li><b>Quelle und Ziel einrichten</b><kbd>Einstellungen</kbd> → Quellen: den <code>DCIM</code>-Ordner der SD-Karte bzw. Kamera eintragen. Im Hauptfenster „Erweiterte Optionen“ einschalten und den Zielordner wählen.</li>
+      <li><b>Karte einstecken, Quelle anhaken</b>Unter „Filter“ erscheinen alle Sessions der Karte mit Datum, Uhrzeit und Ort. Die neueste ist vorausgewählt.</li>
+      <li><b>Sessions wählen und benennen</b>Weitere Sessions anhaken. Je Session Datum und Ereignis prüfen – der Ort ist schon eingetragen, Vorschläge stehen darunter. Rechts zeigt die Vorschau, was wohin kopiert wird.</li>
+      <li><b>Kopieren starten</b>Nach dem Import zeigt MediaSync das Ergebnis und bietet an, ältere, bereits gesicherte Sessions von der Karte zu löschen.</li>
+    </ol>
+  </section>
+
+  <section id="anleitung">
+    <h2>Anleitung</h2>
+    <p class="muted">Dieselbe Anleitung steht auch in der App (Menü Hilfe bzw. 📖).</p>
+    <details class="chapter" open><summary>Einleitung</summary><div class="body"><h4>Was ist MediaSync?</h4><p>MediaSync ist eine Desktop-Anwendung für macOS und Windows, die zwei Aufgaben übernimmt:</p>
+<p>📥 Import: Mediendateien von Drohnen, Kameras und SD-Karten werden automatisch erkannt, nach konfigurierbaren Regeln sortiert und in eine strukturierte Ordnerhierarchie kopiert.</p>
+<p>📤 Export: Fertig bearbeitete Projekte werden mit einem Klick an beliebige Zielordner verteilt oder direkt in Apple Fotos importiert.</p><h4>Typischer Workflow</h4><ul><li>Kamera / Drohne anschließen</li><li>Im Import-Tab Vorlage wählen, Zielordner eingeben → Kopieren starten</li><li>Material bearbeiten, fertige Dateien in den Export-Unterordner legen</li><li>Im Export-Tab Projektordner auswählen → Export starten (Ordner oder Apple Fotos)</li></ul></div></details>
+<details class="chapter"><summary>Vorlagen</summary><div class="body"><h4>Was sind Vorlagen?</h4><p>Vorlagen speichern deine Import- oder Export-Konfiguration unter einem Namen. Du kannst mehrere Vorlagen anlegen — z. B. 'DJI Drohne', 'Nikon Z7', 'iPhone' — und per Dropdown in der Vorlagen-Leiste jederzeit wechseln.</p><h4>Vorlage wechseln</h4><p>Die Vorlagen-Leiste befindet sich oben in Import- und Export-Tab. Das Dropdown zeigt alle gespeicherten Vorlagen. Ein Klick lädt sofort die zugehörigen Quellen, Ziele und Einstellungen.</p><h4>Neue Vorlage anlegen</h4><p>Klicke auf ＋ in der Vorlagen-Leiste. Ein Wizard führt dich in 4 Schritten:</p><ul><li>Starter-Vorlage wählen (DJI Drohne, Spiegelreflex, iPhone, Leer)</li><li>Namen eingeben</li><li>Datumsregeln konfigurieren (optional)</li><li>Bestätigung</li></ul>
+<p>Pfade und Regeln kannst du danach in ⚙ Einstellungen anpassen.</p><h4>Vorlage bearbeiten</h4><p>Klicke auf ✎ in der Vorlagen-Leiste. Der Dialog bietet:</p><ul><li>Umbenennen &amp; Speichern: nur den Namen ändern</li><li>↻ Mit aktuellen Einstellungen überschreiben: aktuelle Quellen/Ziele aus ⚙ Einstellungen werden in die Vorlage gespeichert</li><li>🗑 Löschen: Vorlage entfernen (nicht möglich wenn nur eine vorhanden)</li></ul></div></details>
+<details class="chapter"><summary>Import</summary><div class="body"><h4>Quellen (QUELLEN → ZIELE)</h4><p>Der Bereich zeigt alle Quellen der aktiven Vorlage als Karten. ● grün = Quelle erreichbar, ● grau = nicht gefunden.</p>
+<p>Quellen anlegen und Pfade konfigurieren: ⚙ Einstellungen → Import.</p><h4>Globales Ziel</h4><p>Das globale Ziel ist der Basisordner für Quellen ohne eigenes Ziel. Im Feld 'Neuer Ordner' kannst du einen Unterordner angeben (z. B. '2026.04.25 Alpenflug') — MediaSync legt ihn automatisch an.</p><h4>Datumsfilter</h4><p>Sessions — listet alle Aufnahmetage auf den gewählten Quellen mit Uhrzeit, Anzahl Fotos/Videos, Größe und erkanntem Ort (GPS). Kopiert werden die angehakten Sessions; standardmäßig ist die neueste vorausgewählt. Jede angehakte Session bekommt ihren eigenen Ordner: darunter klappen Datum (◀/▶, Standard = Aufnahmetag) und Ereignis auf, das mit dem erkannten Ort vorbelegt ist — weitere Orte stehen als Vorschläge daneben. Der Ordnername entsteht aus der Vorlage „Neuer Ordner“ (z. B. „&lt;datum&gt; &lt;ereignis&gt;“). Die Datum/Ereignis-Zeile im globalen Ziel gilt nur bei „Alle Dateien“. Ein Dreh über Mitternacht bleibt eine Session, solange zwischen den Aufnahmen weniger als 2 Stunden Pause liegen.</p>
+<p>Alle Dateien — kopiert alles ohne Datumsfilterung.</p>
+<p>Die letzte Auswahl wird automatisch gespeichert.</p><h4>Vorschau &amp; Import starten</h4><p>Klicke auf 'Vorschau aktualisieren' um zu sehen, welche Dateien kopiert werden. Die Vorschau zeigt pro Zielordner den vollständigen Zielpfad, darunter eine Markierung 'GLOBALES ZIEL' oder 'EIGENES ZIEL · &lt;Quelle&gt;' — je nachdem, ob die jeweilige Quelle das globale Ziel nutzt oder ein eigenes hat. Ist der Pfad zu lang für die Seitenleiste, wird er vorne mit „…“ gekürzt; der komplette Pfad erscheint dann beim Hovern als Tooltip. Darunter pro Zielkategorie: neu, vorhanden (Duplikate), Größe.</p>
+<p>Klicke auf '▶ Kopieren starten'. Nach Abschluss kannst du optional die Quelldateien löschen.</p><h4>Fenster- und Seitenleistengröße merken</h4><p>Die Breite der rechten Seitenleiste (Erweiterte Optionen + Vorschau) lässt sich per Ziehgriff zwischen Formular und Seitenleiste anpassen. Sowohl diese Breite als auch die Fenstergröße werden beim Beenden von MediaSync gespeichert und beim nächsten Start als neuer Standard wiederhergestellt.</p><h4>Nachbearbeitung — Lightroom Classic</h4><p>Im Bereich 'NACHBEARBEITUNG' unterhalb der Filter steht die Option '🟦 Lightroom Classic — Katalog nach Import im Zielordner anlegen'. Sie ist standardmäßig aktiviert. Bei jedem Import kopiert MediaSync die einmalig in Lightroom Classic erstellte leere .lrcat-Vorlage in den neuen Zielordner, benennt sie nach dem Ordnernamen (ohne Leerzeichen/Punkte) und öffnet sie anschließend in Lightroom Classic.</p>
+<p>Den Pfad zur Vorlage hinterlegst du einmal unter ⚙ Einstellungen → 🟦 Lightroom Classic. Den eigentlichen Foto-Import (Datei → Importieren …) löst du danach mit einem Klick in Lightroom aus.</p></div></details>
+<details class="chapter"><summary>Export</summary><div class="body"><h4>Projektordner</h4><p>MediaSync scannt den konfigurierten Hauptordner und zeigt alle Unterordner als Routing-Karten, die mindestens einen der konfigurierten Quellpfade enthalten (Standard: Media/Export — konfigurierbar in ⚙ Einstellungen).</p><h4>Mehrere Quellpfade</h4><p>Du kannst mehrere Unterordner als Exportquellen definieren — z. B.:</p><ul><li>Media/Export  (fertige Exporte)</li><li>Video         (Videos direkt)</li><li>Media/Panorama (Panoramabilder)</li></ul>
+<p>MediaSync sammelt Dateien aus allen konfigurierten Pfaden eines Ordners. Konfiguration in ⚙ Einstellungen → Export → Quellpfade.</p><h4>Ordner manuell hinzufügen</h4><p>Mit ＋ Ordner manuell hinzufügen kannst du beliebige Ordner ergänzen, die nicht im Hauptordner liegen — z. B. einen Podcast-Ordner oder ein externes Laufwerk.</p><h4>Export starten</h4><p>Wähle Ordner per Checkbox aus und klicke auf '▶ Export starten'. Die Vorschau zeigt pro Ziel: neu zu exportierende und bereits vorhandene Dateien.</p>
+<p>Apple-Fotos-Ziele: kein Duplikatvergleich möglich, es werden alle Dateien übergeben.</p>
+<p>Die Vorschau-Karte ist standardmäßig größer als die Medienordner-Liste darüber — sie ist meist die wichtigere Information kurz vor dem Start. Kleine „?“-Symbole neben MEDIENORDNER, EXPORT-ZIELE und VORSCHAU erklären die jeweiligen Bereiche im Detail.</p></div></details>
+<details class="chapter"><summary>Einstellungen</summary><div class="body"><h4>Einstellungen öffnen</h4><p>Klicke auf '⚙ Einstellungen' in der Titelleiste. Der Dialog hat zwei Tabs: Import (Quellen, Regeln) und Export (Ziele, Quellpfade).</p><details class="chapter"><summary>Quellen konfigurieren</summary><div class="body"><h4>Quelle hinzufügen</h4><p>Im Tab 'Import' → '+ Quelle hinzufügen'. Name und Pfad zum DCIM-Ordner eingeben. Auf macOS sind externe Laufwerke unter /Volumes/... erreichbar.</p><h4>Eigenes Ziel pro Quelle</h4><p>Jede Quelle kann ein eigenes Zielverzeichnis haben — unabhängig vom globalen Ziel im Import-Tab. Dazu im Import-Tab auf den blauen ✎-Button neben der Quelle klicken. Leer lassen = globales Ziel wird verwendet.</p><h4>Datumsplatzhalter</h4><p>In 'Neuer Ordner' und im eigenen Zielverzeichnis einer Quelle kann der Platzhalter &lt;datum&gt; verwendet werden — wird beim Kopieren durch das im Import-Tab per ◀ Datum ▶-Stepper gewählte Datum ersetzt (Default: heute). Das Format von &lt;datum&gt; (z. B. '2026.08.30' vs. '2026-08-30') stellt man unter Einstellungen → 🗓 Datumsformat ein — gilt dann überall gleich. Einzelne Bestandteile &lt;yyyy&gt; &lt;mm&gt; &lt;tt&gt; sind zusätzlich verfügbar, z. B. für echte Ordnerebenen wie '/Archiv/&lt;yyyy&gt;/&lt;mm&gt;/'. Der Stepper wirkt auf beides: 'Neuer Ordner' und individuelle Ziele bleiben so immer synchron, auch wenn man z. B. wegen einer Aufnahme nach Mitternacht einen Tag zurückspringt.</p>
+<p>Zusätzlich gibt es &lt;ereignis&gt;: ein Freitext-Feld neben dem Datums-Stepper, einmal pro Kopiervorgang eingegeben (z. B. 'Hafenrundfahrt') und ebenso in 'Neuer Ordner' wie in individuellen Zielen nutzbar, z. B. '&lt;datum&gt;_&lt;ereignis&gt;' → '2026.08.31_Hafenrundfahrt'. 'Neuer Ordner' startet standardmäßig mit '&lt;datum&gt; &lt;ereignis&gt;'. Bleibt das Ereignis-Feld leer, entfällt einfach dieser Teil.</p></div></details><details class="chapter"><summary>Regeln &amp; Bedingungen</summary><div class="body"><h4>Was sind Regeln?</h4><p>Regeln bestimmen, in welchen Unterordner eine Datei kopiert wird. Die erste passende Regel gewinnt — Dateien ohne passende Regel werden nicht kopiert.</p><h4>Bedingungstypen</h4><ul><li>Dateiendung: z. B. '.mp4' → Video/</li><li>Ordner enthält: z. B. 'PANORAMA' → Media/Panorama/</li><li>Dateiname-Muster: Platzhalter wie 'IMG_*' → Media/</li><li>Datum: neuer als N Tage/Wochen/Monate → Datei-Altersfilter</li><li>Datum: Unterordner → Dateien in Datumsordner sortieren, z. B. 2026/04/</li></ul><h4>Reihenfolge der Regeln</h4><p>Regeln werden von oben nach unten geprüft. Spezifischere Regeln (Ordnername, Datum) vor allgemeineren (Dateiendung) platzieren.</p></div></details><details class="chapter"><summary>Regel-Templates</summary><div class="body"><h4>Was sind Regel-Templates?</h4><p>Regel-Templates sind gespeicherte Regelsets, die du auf mehrere Quellen anwenden kannst. Praktisch wenn du mehrere Kameras mit gleicher Dateistruktur hast.</p><h4>Template speichern und laden</h4><p>Klicke im Regelbereich einer Quelle auf das Template-Symbol (⋮). Du kannst die aktuellen Regeln als neues Template speichern oder ein vorhandenes Template laden — bestehende Regeln werden dabei ersetzt.</p></div></details><details class="chapter"><summary>Export-Ziele</summary><div class="body"><h4>Ziel hinzufügen</h4><p>Im Tab 'Export' → '+ Ziel hinzufügen'. Wähle den Typ:</p><ul><li>Ordner: Dateien werden in einen lokalen Ordner kopiert</li><li>Apple Fotos (nur macOS): Dateien werden in ein Album importiert</li></ul><h4>Export-Quellpfade konfigurieren</h4><p>Unter 'Quellpfade' kannst du mehrere Unterordner definieren, aus denen der Export Dateien sammelt (z. B. Media/Export, Video, Media/Panorama). Mit '+ Pfad' neue Einträge hinzufügen, × zum Entfernen.</p></div></details></div></details>
+<details class="chapter"><summary>Protokoll</summary><div class="body"><h4>Verlauf einsehen</h4><p>Das Protokoll zeigt alle Import- und Export-Vorgänge mit Datum, Uhrzeit, Anzahl kopierter Dateien und Gesamtgröße. Klicke auf einen Eintrag für die Detailansicht.</p><h4>CSV-Export</h4><p>Mit 'CSV (alle)' exportierst du den gesamten Verlauf als CSV-Datei (kompatibel mit Excel und Numbers).</p></div></details>
+<details class="chapter"><summary>Tipps &amp; Fehlerbehebung</summary><div class="body"><h4>Festplattenzugriff (macOS)</h4><p>Falls macOS Berechtigungen für externe Laufwerke verweigert:<br>Systemeinstellungen → Datenschutz &amp; Sicherheit → Voller Festplattenzugriff → MediaSync hinzufügen.</p><h4>Keine Dateien in der Vorschau</h4><p>Mögliche Ursachen:</p><ul><li>Quelle nicht aktiviert (Checkbox im Import-Tab)</li><li>Pfad der Quelle nicht korrekt (⚙ Einstellungen prüfen)</li><li>Laufwerk nicht eingehängt</li><li>Datumsfilter 'Neueste' filtert alle Dateien weg — auf 'Alle' wechseln</li></ul><h4>Export-Ordner nicht sichtbar</h4><p>MediaSync sucht Exportdateien in den konfigurierten Quellpfaden (Standard: Media/Export). Stelle sicher, dass deine fertigen Dateien im richtigen Unterordner liegen, oder füge den passenden Pfad in ⚙ Einstellungen → Export → Quellpfade hinzu.</p><h4>Quelldateien löschen nach Import</h4><p>Nach erfolgreichem Import bietet MediaSync an, die Quelldateien zu löschen. Nutze diese Option erst wenn du sicher bist, dass alle Dateien korrekt kopiert wurden. Der Löschvorgang kann nicht rückgängig gemacht werden.</p></div></details>
+  </section>
+
+  <section id="neu">
+    <h2>Was ist neu</h2>
+    <div class="notes"><h3>v9.12 <small>aktuell</small></h3><ul><li>Windows-Version wird jetzt bei jeder neuen Version automatisch mitgebaut (als ZIP mit MediaSync.exe)</li></ul>
+<h3>v9.11</h3><ul><li>Lightroom-Katalog für jede kopierte Session mit Fotos; geöffnet wird der Katalog der neuesten Session — Lightroom Classic kann nur einen Katalog gleichzeitig offen haben, die übrigen liegen zum Doppelklick im jeweiligen Session-Ordner</li></ul>
+<h3>v9.00</h3><ul><li>Mehrere Sessions in einem Durchgang kopieren, jede in ihren eigenen Ordner: angehakte Sessions klappen auf und haben je ein eigenes Datum (◀/▶) und Ereignis — vorbelegt mit dem erkannten Ort, weitere Orte der Session als Vorschlag-Chips, „📌 als Ort merken“ direkt dort. Der Ordnername entsteht aus der Vorlage „Neuer Ordner“ pro Session; Backup-Ziel, eigene Quellen-Ziele und Lightroom-Katalog richten sich ebenfalls nach der Session. Die globale Datum/Ereignis-Zeile gilt nur noch für „Alle Dateien“</li></ul>
+<h3>v8.90</h3><ul><li>Import-Filter „Sessions“ ersetzt „Neueste“ und „Zeitfenster“: Liste aller Aufnahmetage auf den Quellen mit Uhrzeit, Anzahl Fotos/Videos, Größe und erkanntem Ort — einfach die gewünschten Sessions anhaken statt tageweise durchzusteppen (Standard: neueste). Bei genau einer Session springt das Datum für „Neuer Ordner“ auf ihren Tag. Ein Dreh über Mitternacht bleibt eine Session (Pause unter 2 Stunden)</li></ul>
+<h3>v8.80</h3><ul><li>Absturz behoben, der zufällig mitten im Betrieb auftrat (iPhone-USB-Erkennung: fehlende Reaktion auf das Abziehen/Sperren des iPhones)</li></ul>
+<h3>v8.79</h3><ul><li>Rückfragen vor dem Löschen (Quelldateien nach dem Import, Protokoll leeren, Vorlage/Quelle/Ziel löschen) lassen sich einzeln abschalten: Einstellungen → Programm → Rückfragen</li></ul>
+<h3>v8.69</h3><ul><li>Import/Export-Umschaltung im Hauptfenster deutlich besser erkennbar: großes Pill-Segment mit kräftig gefülltem aktiven Modus (weiße fette Schrift auf Akzentblau), der inaktive Modus ist dezent grau mit Hover-Effekt</li></ul>
+<h3>v8.59</h3><ul><li>Einstellungen übersichtlicher: statt zwei langer Tabs jetzt links eine Navigation mit fünf Bereichen — 📂 Quellen, 📤 Export, 🗂 Ordner &amp; Namen (Standard-Ziel, Datumsformat, Ignorieren), 📍 Orte, ⚙️ Programm (Protokoll, Lightroom, Erscheinungsbild)</li><li>Quellen und Export-Ziele starten eingeklappt als eine Zeile (Name, Pfad, Anzahl Regeln); ▸/▾ klappt die Details auf, neue Einträge sind direkt aufgeklappt. Lange Erklärtexte sind zu einer Zeile plus „?“-Tooltip geworden</li><li>* Fix: Export-Quellpfade (Unterpfade) gingen beim Speichern verloren, wenn man den Export-Tab nicht gerade geöffnet hatte</li></ul>
+<h3>v8.49</h3><ul><li>Einstellungen → Import: neuer Bereich „📍 Gemerkte Orte“ — Orte umbenennen, Koordinaten und Radius ändern, löschen oder von Hand hinzufügen (Koordinaten wie „53.5398, 9.9865“ aus Karten-Apps lassen sich direkt ins Feld Breite einfügen); dort auch der Schalter fürs Online-Nachschlagen. Eingaben werden beim Speichern geprüft</li></ul>
+<h3>v8.39</h3><ul><li>* Ortsvorschlag: Geschäfte, Lokale und Büros aus OpenStreetMap werden nicht mehr als Ort vorgeschlagen (z. B. „Fang &amp; Feld“), sondern nur Wahrzeichen/Gebäude oder sonst der Stadtteil (z. B. „HafenCity“)</li><li>Wurde eine Session an mehreren Orten aufgenommen, werden alle erkannten Orte mit Komma getrennt ins Ereignis-Feld eingetragen</li></ul>
+<h3>v8.38</h3><ul><li>Ereignis-Vorschlag aus GPS: beim Vorschau-Scan liest MediaSync die Koordinaten der Fotos (EXIF, auch DNG) bzw. der DJI-SRT-Dateien und trägt den erkannten Ort ins leere Ereignis-Feld ein; weitere Orte erscheinen als anklickbare Chips darunter. Eigene Orte (★, z. B. „Elphi“, „Michel“) haben Vorrang — mit „📌 … als Ort merken“ lernst du neue dazu, ⚙ verwaltet sie. Unbekannte Orte schlägt MediaSync optional bei OpenStreetMap nach (nur die Koordinate geht ins Netz; abschaltbar). Selbst getippte Ereignisse werden nie überschrieben</li></ul>
+<h3>v8.28</h3><ul><li>Ergebnis-Karte passt ihre Höhe an den Inhalt an (weniger Leerraum), Statistik und Löschbereich kompakter; der funktionslose Scrollbalken erscheint nur noch, wenn der Inhalt wirklich nicht ins Fenster passt</li><li>Lightroom-Hinweis auf genau zwei Zeilen: „Katalog angelegt“ und „Quelle“</li></ul>
+<h3>v8.27</h3><ul><li>* Fix: Zähler in der abgeschlossenen Fortschrittsansicht (z. B. Export-Ziele, ZIP) standen noch auf „0 / n“, obwohl der Balken 100 % zeigte</li></ul>
+<h3>v8.26</h3><ul><li>Kopier-/Ergebnis-Karte durchgehend hell (bzw. passend zum gewählten Theme, wie das Hauptfenster) statt dunkel</li><li>Fortschrittsanzeige deutlich kompakter (kleinere Balken und Abstände), die Karte ist größer, damit Ergebnis und Löschauswahl darunter Platz haben; Lightroom-Hinweis kürzer auf zwei kleine Zeilen</li></ul>
+<h3>v8.16</h3><ul><li>Kopieren, Ergebnis und Löschen sind jetzt WIRKLICH eine Ansicht: der Fortschritt bleibt oben stehen (auf 100 %), Ergebnis, Lightroom-Hinweis und Lösch-Auswahl erscheinen darunter in derselben Karte — nichts wird mehr ausgetauscht oder überdeckt</li></ul></div>
+    <p class="muted" style="font-size:14px">Ältere Versionen: in der App unter Hilfe → Was ist neu.</p>
+  </section>
+
+  <section id="installation">
+    <h2>Installation</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Mac</h3>
+        <p>Benötigt einen Mac mit Apple-Chip (M1 oder neuer).</p>
+        <ol>
+          <li><code>MediaSync-Mac.zip</code> herunterladen und per Doppelklick entpacken.</li>
+          <li><b>MediaSync</b> in den Ordner <i>Programme</i> ziehen und öffnen.</li>
+          <li>Meldet macOS, die App könne nicht geöffnet werden: <i>Systemeinstellungen → Datenschutz &amp; Sicherheit</i>, ganz unten bei MediaSync auf <b>Dennoch öffnen</b> klicken und bestätigen. Das ist nur einmal nötig.</li>
+          <li>Beim ersten Zugriff auf SD-Karte oder Ordner fragt macOS nach der Erlaubnis – bitte zulassen.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <p>Windows 10 oder 11 (64 Bit).</p>
+        <ol>
+          <li><code>MediaSync-Windows.zip</code> herunterladen, Rechtsklick → <b>Alle extrahieren</b>.</li>
+          <li>Im entpackten Ordner <code>MediaSync.exe</code> starten. Den Ordner bitte zusammenlassen – die .exe allein läuft nicht.</li>
+          <li>Zeigt Windows „Der Computer wurde durch Windows geschützt“: <b>Weitere Informationen → Trotzdem ausführen</b>.</li>
+        </ol>
+        <p class="muted">Apple-Fotos-Export und iPhone-USB-Import gibt es nur auf dem Mac.</p>
+      </div>
+    </div>
+    <div class="callout">Warum die Warnung? MediaSync ist ein privates Projekt und nicht kostenpflichtig bei Apple bzw. Microsoft registriert. Die App sendet nichts ins Internet außer – abschaltbar – GPS-Koordinaten an OpenStreetMap, um Ortsnamen zu finden.</div>
+  </section>
+</main>
+<footer>MediaSync v9.12 · © 2026 dressler-apps · Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert, ohne Gewähr · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
+</body>
+</html>
