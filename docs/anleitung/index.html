@@ -29,7 +29,7 @@
 </div></header>
 <main>
 
-  <p class="eyebrow">Anleitung · Version v9.20</p>
+  <p class="eyebrow">Anleitung · Version v9.40</p>
   <h1>Anleitung</h1>
   <p class="lead">Dieselbe Anleitung steht in der App unter Hilfe → Bedienungsanleitung (📖).</p>
   <div class="doc">
@@ -52,6 +52,10 @@
 <h4>Datumsfilter</h4><p>Sessions — listet alle Aufnahmetage auf den gewählten Quellen mit Uhrzeit, Anzahl Fotos/Videos, Größe und erkanntem Ort (GPS). Kopiert werden die angehakten Sessions; standardmäßig ist die neueste vorausgewählt. Jede angehakte Session bekommt ihren eigenen Ordner: darunter klappen Datum (◀/▶, Standard = Aufnahmetag) und Ereignis auf, das mit dem erkannten Ort vorbelegt ist — weitere Orte stehen als Vorschläge daneben. Der Ordnername entsteht aus der Vorlage „Neuer Ordner“ (z. B. „&lt;datum&gt; &lt;ereignis&gt;“). Die Datum/Ereignis-Zeile im globalen Ziel gilt nur bei „Alle Dateien“. Ein Dreh über Mitternacht bleibt eine Session, solange zwischen den Aufnahmen weniger als 2 Stunden Pause liegen.</p>
 <p>Alle Dateien — kopiert alles ohne Datumsfilterung.</p>
 <p>Die letzte Auswahl wird automatisch gespeichert.</p>
+<h4>Medien aufräumen (Sessions löschen)</h4><p>Über „🗑 Medien aufräumen …“ im Filter-Bereich lassen sich Sessions direkt auf den Medien löschen – unabhängig von einem Import. Geprüft werden die im Hauptfenster angehakten Quellen; zeigen zwei Quellen auf dieselbe Karte, erscheint sie nur einmal.</p>
+<p>Jede Session wird gegen das Import-Protokoll geprüft. ✅ gesichert heißt: jede Datei wurde erfolgreich kopiert und liegt noch im Ziel – oder du hast sie dort nach dem Import aussortiert (die Datei fehlt, ihr Zielordner existiert aber noch). Nicht gesichert sind Dateien, die nie importiert wurden, deren Ziel-Laufwerk nicht angeschlossen ist oder deren Zielordner fehlt (umbenannt oder verschoben). Nur gesicherte Sessions sind vorausgewählt; alle anderen lassen sich nach einer zusätzlichen Warnung trotzdem löschen, z. B. um Ausschuss wegzuwerfen.</p>
+<p>Gelöscht wird endgültig (nicht in den Papierkorb, der auf SD-Karten keinen Platz freigäbe), und zwar die ganze Session auf dem Medium, inklusive Begleitdateien. Ignorierte Ordner wie MISC bleiben unberührt, leer gewordene Unterordner werden entfernt. Jeder Löschvorgang steht im Protokoll. iPhone-Quellen sind ausgenommen – dort in der Fotos-App löschen.</p>
+<p>Dieselbe Prüfung gilt beim Löschen direkt nach einem Import.</p>
 <h4>Vorschau &amp; Import starten</h4><p>Klicke auf 'Vorschau aktualisieren' um zu sehen, welche Dateien kopiert werden. Die Vorschau zeigt pro Zielordner den vollständigen Zielpfad, darunter eine Markierung 'GLOBALES ZIEL' oder 'EIGENES ZIEL · &lt;Quelle&gt;' — je nachdem, ob die jeweilige Quelle das globale Ziel nutzt oder ein eigenes hat. Ist der Pfad zu lang für die Seitenleiste, wird er vorne mit „…“ gekürzt; der komplette Pfad erscheint dann beim Hovern als Tooltip. Darunter pro Zielkategorie: neu, vorhanden (Duplikate), Größe.</p>
 <p>Klicke auf '▶ Kopieren starten'. Nach Abschluss kannst du optional die Quelldateien löschen.</p>
 <h4>Fenster- und Seitenleistengröße merken</h4><p>Die Breite der rechten Seitenleiste (Erweiterte Optionen + Vorschau) lässt sich per Ziehgriff zwischen Formular und Seitenleiste anpassen. Sowohl diese Breite als auch die Fenstergröße werden beim Beenden von MediaSync gespeichert und beim nächsten Start als neuer Standard wiederhergestellt.</p>
@@ -86,6 +90,8 @@
 <h4>Verlauf einsehen</h4><p>Das Protokoll zeigt alle Import- und Export-Vorgänge mit Datum, Uhrzeit, Anzahl kopierter Dateien und Gesamtgröße. Klicke auf einen Eintrag für die Detailansicht.</p>
 <h4>CSV-Export</h4><p>Mit 'CSV (alle)' exportierst du den gesamten Verlauf als CSV-Datei (kompatibel mit Excel und Numbers).</p>
 <h2 id="tipps-fehlerbehebung">Tipps &amp; Fehlerbehebung</h2>
+<h4>Lizenzen &amp; Datenschutz</h4><p>MediaSync ist kostenlos; private und berufliche Nutzung sowie die unveränderte, kostenlose Weitergabe sind erlaubt. Den vollständigen Lizenztext und die Lizenzen der mitgelieferten Software anderer Hersteller zeigt Hilfe → Lizenzen.</p>
+<p>MediaSync arbeitet lokal. Nur für Ortsvorschläge werden – abschaltbar unter Einstellungen → Orte – GPS-Koordinaten an den OpenStreetMap-Dienst Nominatim gesendet. Ortsnamen: © OpenStreetMap-Mitwirkende, Open Database License (ODbL).</p>
 <h4>Hilfe &amp; Support</h4><p>Fragen, Fehler oder Ideen? Im Menü Hilfe gibt es „Frage stellen …“, „Fehler melden …“ und „Wunsch äußern …“. Sie öffnen die passende Seite auf GitHub; beim Fehler sind MediaSync-Version und System schon eingetragen. Zum Schreiben braucht man ein kostenloses GitHub-Konto. Alles dort ist öffentlich lesbar – bitte keine privaten Daten mitschicken.</p>
 <h4>Festplattenzugriff (macOS)</h4><p>Falls macOS Berechtigungen für externe Laufwerke verweigert:<br>Systemeinstellungen → Datenschutz &amp; Sicherheit → Voller Festplattenzugriff → MediaSync hinzufügen.</p>
 <h4>Keine Dateien in der Vorschau</h4><p>Mögliche Ursachen:</p><ul><li>Quelle nicht aktiviert (Checkbox im Import-Tab)</li><li>Pfad der Quelle nicht korrekt (⚙ Einstellungen prüfen)</li><li>Laufwerk nicht eingehängt</li><li>Datumsfilter 'Neueste' filtert alle Dateien weg — auf 'Alle' wechseln</li></ul>
@@ -94,6 +100,6 @@
   </div>
 
 </main>
-<footer>MediaSync v9.20 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="../LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
+<footer>MediaSync v9.40 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="../LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
 </body>
 </html>

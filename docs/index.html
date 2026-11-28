@@ -19,7 +19,7 @@
 
   <div class="hero">
     <div>
-      <p class="eyebrow">macOS · Windows · Version v9.20</p>
+      <p class="eyebrow">macOS · Windows · Version v9.40</p>
       <h1>MediaSync</h1>
       <p class="lead">MediaSync holt Fotos, Videos und Begleitdateien aus beliebig vielen Quellen – Drohne, Kamera,
       SD-Karte, iPhone – und sortiert sie nach frei einstellbaren Regeln in einen Zielordner pro Aufnahme-Session.
@@ -56,7 +56,10 @@
 
   <section id="neu">
     <h2>Was ist neu</h2>
-    <div class="notes"><h3>v9.20 <small>aktuell</small></h3><ul><li>Support direkt aus der App: Hilfe → Frage stellen / Fehler melden / Wunsch äußern öffnet die passende Seite auf GitHub (beim Fehler sind Version und System schon eingetragen)</li><li>Windows: das Hilfe-Menü hat jetzt eine Beschriftung</li></ul>
+    <div class="notes"><h3>v9.40 <small>aktuell</small></h3><ul><li>Medien aufräumen versteht jetzt deinen Ablauf „kopieren → im Ziel aussortieren → bearbeiten“: Dateien, die nach dem Import im Ziel gelöscht wurden, gelten als aussortiert und damit gesichert (Anzeige z. B. „gesichert · 47 im Ziel, 78 aussortiert“)</li><li>Geprüft werden nur die im Hauptfenster angehakten Quellen; zeigen zwei Quellen auf dieselbe Karte, erscheint sie nur einmal</li><li>Klare Hinweise statt „nicht gesichert“: nie importiert, Ziel nicht erreichbar, Zielordner fehlt, keine Regel für .MP4 …</li></ul>
+<h3>v9.31</h3><ul><li>Hilfe → Lizenzen: Lizenz von MediaSync und vollständige Lizenztexte der mitgelieferten Software anderer Hersteller (Python, Tcl/Tk, Pillow u. a.)</li><li>Quellenangabe „© OpenStreetMap-Mitwirkende“ bei online ermittelten Ortsnamen</li></ul>
+<h3>v9.30</h3><ul><li>Medien aufräumen: Sessions direkt auf SD-Karten, Kameras und Laufwerken löschen (Filter → „🗑 Medien aufräumen …“), mit Prüfung gegen das Import-Protokoll – nur vollständig gesicherte Sessions sind vorausgewählt, alles andere nur nach Warnung</li><li>Löschen nach dem Import zeigt jetzt ebenfalls, ob jede Session gesichert ist</li></ul>
+<h3>v9.20</h3><ul><li>Support direkt aus der App: Hilfe → Frage stellen / Fehler melden / Wunsch äußern öffnet die passende Seite auf GitHub (beim Fehler sind Version und System schon eingetragen)</li><li>Windows: das Hilfe-Menü hat jetzt eine Beschriftung</li></ul>
 <h3>v9.12</h3><ul><li>Windows-Version wird jetzt bei jeder neuen Version automatisch mitgebaut (als ZIP mit MediaSync.exe)</li></ul>
 <h3>v9.11</h3><ul><li>Lightroom-Katalog für jede kopierte Session mit Fotos; geöffnet wird der Katalog der neuesten Session — Lightroom Classic kann nur einen Katalog gleichzeitig offen haben, die übrigen liegen zum Doppelklick im jeweiligen Session-Ordner</li></ul>
 <h3>v9.00</h3><ul><li>Mehrere Sessions in einem Durchgang kopieren, jede in ihren eigenen Ordner: angehakte Sessions klappen auf und haben je ein eigenes Datum (◀/▶) und Ereignis — vorbelegt mit dem erkannten Ort, weitere Orte der Session als Vorschlag-Chips, „📌 als Ort merken“ direkt dort. Der Ordnername entsteht aus der Vorlage „Neuer Ordner“ pro Session; Backup-Ziel, eigene Quellen-Ziele und Lightroom-Katalog richten sich ebenfalls nach der Session. Die globale Datum/Ereignis-Zeile gilt nur noch für „Alle Dateien“</li></ul>
@@ -67,10 +70,7 @@
 <h3>v8.59</h3><ul><li>Einstellungen übersichtlicher: statt zwei langer Tabs jetzt links eine Navigation mit fünf Bereichen — 📂 Quellen, 📤 Export, 🗂 Ordner &amp; Namen (Standard-Ziel, Datumsformat, Ignorieren), 📍 Orte, ⚙️ Programm (Protokoll, Lightroom, Erscheinungsbild)</li><li>Quellen und Export-Ziele starten eingeklappt als eine Zeile (Name, Pfad, Anzahl Regeln); ▸/▾ klappt die Details auf, neue Einträge sind direkt aufgeklappt. Lange Erklärtexte sind zu einer Zeile plus „?“-Tooltip geworden</li><li>* Fix: Export-Quellpfade (Unterpfade) gingen beim Speichern verloren, wenn man den Export-Tab nicht gerade geöffnet hatte</li></ul>
 <h3>v8.49</h3><ul><li>Einstellungen → Import: neuer Bereich „📍 Gemerkte Orte“ — Orte umbenennen, Koordinaten und Radius ändern, löschen oder von Hand hinzufügen (Koordinaten wie „53.5398, 9.9865“ aus Karten-Apps lassen sich direkt ins Feld Breite einfügen); dort auch der Schalter fürs Online-Nachschlagen. Eingaben werden beim Speichern geprüft</li></ul>
 <h3>v8.39</h3><ul><li>* Ortsvorschlag: Geschäfte, Lokale und Büros aus OpenStreetMap werden nicht mehr als Ort vorgeschlagen (z. B. „Fang &amp; Feld“), sondern nur Wahrzeichen/Gebäude oder sonst der Stadtteil (z. B. „HafenCity“)</li><li>Wurde eine Session an mehreren Orten aufgenommen, werden alle erkannten Orte mit Komma getrennt ins Ereignis-Feld eingetragen</li></ul>
-<h3>v8.38</h3><ul><li>Ereignis-Vorschlag aus GPS: beim Vorschau-Scan liest MediaSync die Koordinaten der Fotos (EXIF, auch DNG) bzw. der DJI-SRT-Dateien und trägt den erkannten Ort ins leere Ereignis-Feld ein; weitere Orte erscheinen als anklickbare Chips darunter. Eigene Orte (★, z. B. „Elphi“, „Michel“) haben Vorrang — mit „📌 … als Ort merken“ lernst du neue dazu, ⚙ verwaltet sie. Unbekannte Orte schlägt MediaSync optional bei OpenStreetMap nach (nur die Koordinate geht ins Netz; abschaltbar). Selbst getippte Ereignisse werden nie überschrieben</li></ul>
-<h3>v8.28</h3><ul><li>Ergebnis-Karte passt ihre Höhe an den Inhalt an (weniger Leerraum), Statistik und Löschbereich kompakter; der funktionslose Scrollbalken erscheint nur noch, wenn der Inhalt wirklich nicht ins Fenster passt</li><li>Lightroom-Hinweis auf genau zwei Zeilen: „Katalog angelegt“ und „Quelle“</li></ul>
-<h3>v8.27</h3><ul><li>* Fix: Zähler in der abgeschlossenen Fortschrittsansicht (z. B. Export-Ziele, ZIP) standen noch auf „0 / n“, obwohl der Balken 100 % zeigte</li></ul>
-<h3>v8.26</h3><ul><li>Kopier-/Ergebnis-Karte durchgehend hell (bzw. passend zum gewählten Theme, wie das Hauptfenster) statt dunkel</li><li>Fortschrittsanzeige deutlich kompakter (kleinere Balken und Abstände), die Karte ist größer, damit Ergebnis und Löschauswahl darunter Platz haben; Lightroom-Hinweis kürzer auf zwei kleine Zeilen</li></ul></div>
+<h3>v8.38</h3><ul><li>Ereignis-Vorschlag aus GPS: beim Vorschau-Scan liest MediaSync die Koordinaten der Fotos (EXIF, auch DNG) bzw. der DJI-SRT-Dateien und trägt den erkannten Ort ins leere Ereignis-Feld ein; weitere Orte erscheinen als anklickbare Chips darunter. Eigene Orte (★, z. B. „Elphi“, „Michel“) haben Vorrang — mit „📌 … als Ort merken“ lernst du neue dazu, ⚙ verwaltet sie. Unbekannte Orte schlägt MediaSync optional bei OpenStreetMap nach (nur die Koordinate geht ins Netz; abschaltbar). Selbst getippte Ereignisse werden nie überschrieben</li></ul></div>
     <p class="muted" style="font-size:14px">Ältere Versionen: in der App unter Hilfe → Was ist neu.</p>
   </section>
 
@@ -113,6 +113,6 @@
   </section>
 
 </main>
-<footer>MediaSync v9.20 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
+<footer>MediaSync v9.40 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
 </body>
 </html>
