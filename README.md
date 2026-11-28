@@ -16,4 +16,4 @@ Medien von Drohne, Kamera und SD-Karte sortiert importieren – nach Sessions mi
 Beim ersten Start fragt macOS bzw. Windows nach, weil die App nicht kostenpflichtig registriert ist – wie es geht, steht unter [Installation](https://dressler-apps.github.io/MediaSync/#installation).
 
 ---
-Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert, ohne Gewähr. Der Quellcode ist nicht öffentlich.
+Kostenlos für den privaten Gebrauch, Weitergabe nur unverändert, ohne Gewähr.
