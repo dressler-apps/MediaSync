@@ -1,0 +1,35 @@
+MediaSync – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/MediaSync/
+
+MediaSync wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket einschließlich dieser Datei).
+
+Nicht erlaubt ist:
+  - MediaSync zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz dies nicht ausdrücklich gestattet.
+
+Haftung
+MediaSync wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust, besteht nicht. Bitte vor dem Löschen von
+Quelldateien prüfen, ob die Sicherung vollständig ist – MediaSync zeigt dafür
+„gesichert“ an, ersetzt aber keine eigene Kontrolle.
+
+Datenschutz
+MediaSync arbeitet lokal auf deinem Rechner und hat kein Konto und keine Statistik.
+Einzige Ausnahme: Für Ortsvorschläge werden – abschaltbar in den Einstellungen
+(Orte) – GPS-Koordinaten einzelner Aufnahmen an den OpenStreetMap-Dienst Nominatim
+gesendet. Ortsnamen: © OpenStreetMap-Mitwirkende, Open Database License (ODbL).
+
+Software anderer Hersteller
+MediaSync enthält Komponenten anderer Hersteller (u. a. Python, Tcl/Tk, Pillow,
+customtkinter). Sie stehen unter ihren eigenen Lizenzen, deren Texte in der Datei
+LIZENZEN-DRITTER.txt bzw. in der App unter Hilfe → Lizenzen stehen.
