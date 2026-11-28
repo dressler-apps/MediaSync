@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "❓ Frage stellen"
+    url: https://github.com/dressler-apps/MediaSync/discussions/new?category=q-a
+    about: Fragen zur Bedienung – Antworten bleiben für alle sichtbar
+  - name: "📖 Anleitung und Quick Guide"
+    url: https://dressler-apps.github.io/MediaSync/
+    about: Vielleicht steht die Antwort schon hier

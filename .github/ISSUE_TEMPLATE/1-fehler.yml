@@ -1,0 +1,24 @@
+name: "🐞 Fehler melden"
+description: Etwas funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Bitte keine privaten Daten (Passwörter, persönliche Pfade, IP-Adressen) mitschicken – alles hier ist öffentlich lesbar." }
+  - type: input
+    id: version
+    attributes: { label: "MediaSync-Version", description: "steht oben links neben dem Logo", placeholder: "v9.12" }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: "System", placeholder: "macOS 15.2 / Windows 11" }
+    validations: { required: true }
+  - type: textarea
+    id: was
+    attributes: { label: "Was ist passiert?", description: "Möglichst mit den Schritten, die dazu geführt haben" }
+    validations: { required: true }
+  - type: textarea
+    id: erwartet
+    attributes: { label: "Was hättest du erwartet?" }
+  - type: textarea
+    id: anhang
+    attributes: { label: "Screenshot / Fehlermeldung", description: "Bild einfach hier hineinziehen. Das Protokoll gibt es im Menü Hilfe → System-Log öffnen." }
