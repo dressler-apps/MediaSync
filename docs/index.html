@@ -19,7 +19,7 @@
 
   <div class="hero">
     <div>
-      <p class="eyebrow">macOS · Windows · Version v9.50</p>
+      <p class="eyebrow">macOS · Windows · Version v9.60</p>
       <h1>MediaSync</h1>
       <p class="lead">MediaSync holt Fotos, Videos und Begleitdateien aus beliebig vielen Quellen – Drohne, Kamera,
       SD-Karte, iPhone – und sortiert sie nach frei einstellbaren Regeln in einen Zielordner pro Aufnahme-Session.
@@ -56,7 +56,8 @@
 
   <section id="neu">
     <h2>Was ist neu</h2>
-    <div class="notes"><h3>v9.50 <small>aktuell</small></h3><ul><li>* Ortsvorschlag trifft Orte genauer: statt des Stadtteils (z. B. „Neustadt“) wird der bekannteste Ort in der Nähe vorgeschlagen, etwa „Hauptkirche Sankt Michaelis“ oder „Jungfernstieg“ (Wikipedia-Umgebungssuche, nur die Koordinate geht ins Netz). Der Stadtteil bleibt die Notlösung, wenn in der Nähe nichts Bekanntes liegt</li><li>* Mehrere Orte einer Session werden feiner getrennt (ab 300 m statt 500 m) und zusammen ins Ereignis-Feld geschrieben, z. B. „Hauptkirche Sankt Michaelis, Jungfernstieg“</li><li>* Keine Hausnummern mehr als Ortsname (vorher z. B. „3“ statt des Dorfnamens)</li></ul>
+    <div class="notes"><h3>v9.60 <small>aktuell</small></h3><ul><li>* Ortsvorschlag erkennt mehrere Orte einer Session zuverlässig: neuer Ort erst nach 15 Minuten Pause oder über 1 km Ortswechsel – ein Drohnenflug über die Alster bleibt ein Ort statt drei</li><li>* Vorgeschlagen werden bekannte Orte (z. B. „Hauptkirche Sankt Michaelis“), keine Firmen, Bahnhöfe oder Gewässer; die Bekanntheit kommt aus Wikidata, gesucht wird bis 400 m rund um die Aufnahmeposition</li><li>* Mehrere Orte werden mit „und“ verknüpft: „Hauptkirche Sankt Michaelis und Jungfernstieg“</li></ul>
+<h3>v9.50</h3><ul><li>* Ortsvorschlag trifft Orte genauer: statt des Stadtteils (z. B. „Neustadt“) wird der bekannteste Ort in der Nähe vorgeschlagen, etwa „Hauptkirche Sankt Michaelis“ oder „Jungfernstieg“ (Wikipedia-Umgebungssuche, nur die Koordinate geht ins Netz). Der Stadtteil bleibt die Notlösung, wenn in der Nähe nichts Bekanntes liegt</li><li>* Mehrere Orte einer Session werden feiner getrennt (ab 300 m statt 500 m) und zusammen ins Ereignis-Feld geschrieben, z. B. „Hauptkirche Sankt Michaelis, Jungfernstieg“</li><li>* Keine Hausnummern mehr als Ortsname (vorher z. B. „3“ statt des Dorfnamens)</li></ul>
 <h3>v9.40</h3><ul><li>Medien aufräumen versteht jetzt deinen Ablauf „kopieren → im Ziel aussortieren → bearbeiten“: Dateien, die nach dem Import im Ziel gelöscht wurden, gelten als aussortiert und damit gesichert (Anzeige z. B. „gesichert · 47 im Ziel, 78 aussortiert“)</li><li>Geprüft werden nur die im Hauptfenster angehakten Quellen; zeigen zwei Quellen auf dieselbe Karte, erscheint sie nur einmal</li><li>Klare Hinweise statt „nicht gesichert“: nie importiert, Ziel nicht erreichbar, Zielordner fehlt, keine Regel für .MP4 …</li></ul>
 <h3>v9.31</h3><ul><li>Hilfe → Lizenzen: Lizenz von MediaSync und vollständige Lizenztexte der mitgelieferten Software anderer Hersteller (Python, Tcl/Tk, Pillow u. a.)</li><li>Quellenangabe „© OpenStreetMap-Mitwirkende“ bei online ermittelten Ortsnamen</li></ul>
 <h3>v9.30</h3><ul><li>Medien aufräumen: Sessions direkt auf SD-Karten, Kameras und Laufwerken löschen (Filter → „🗑 Medien aufräumen …“), mit Prüfung gegen das Import-Protokoll – nur vollständig gesicherte Sessions sind vorausgewählt, alles andere nur nach Warnung</li><li>Löschen nach dem Import zeigt jetzt ebenfalls, ob jede Session gesichert ist</li></ul>
@@ -69,8 +70,7 @@
 <h3>v8.79</h3><ul><li>Rückfragen vor dem Löschen (Quelldateien nach dem Import, Protokoll leeren, Vorlage/Quelle/Ziel löschen) lassen sich einzeln abschalten: Einstellungen → Programm → Rückfragen</li></ul>
 <h3>v8.69</h3><ul><li>Import/Export-Umschaltung im Hauptfenster deutlich besser erkennbar: großes Pill-Segment mit kräftig gefülltem aktiven Modus (weiße fette Schrift auf Akzentblau), der inaktive Modus ist dezent grau mit Hover-Effekt</li></ul>
 <h3>v8.59</h3><ul><li>Einstellungen übersichtlicher: statt zwei langer Tabs jetzt links eine Navigation mit fünf Bereichen — 📂 Quellen, 📤 Export, 🗂 Ordner &amp; Namen (Standard-Ziel, Datumsformat, Ignorieren), 📍 Orte, ⚙️ Programm (Protokoll, Lightroom, Erscheinungsbild)</li><li>Quellen und Export-Ziele starten eingeklappt als eine Zeile (Name, Pfad, Anzahl Regeln); ▸/▾ klappt die Details auf, neue Einträge sind direkt aufgeklappt. Lange Erklärtexte sind zu einer Zeile plus „?“-Tooltip geworden</li><li>* Fix: Export-Quellpfade (Unterpfade) gingen beim Speichern verloren, wenn man den Export-Tab nicht gerade geöffnet hatte</li></ul>
-<h3>v8.49</h3><ul><li>Einstellungen → Import: neuer Bereich „📍 Gemerkte Orte“ — Orte umbenennen, Koordinaten und Radius ändern, löschen oder von Hand hinzufügen (Koordinaten wie „53.5398, 9.9865“ aus Karten-Apps lassen sich direkt ins Feld Breite einfügen); dort auch der Schalter fürs Online-Nachschlagen. Eingaben werden beim Speichern geprüft</li></ul>
-<h3>v8.39</h3><ul><li>* Ortsvorschlag: Geschäfte, Lokale und Büros aus OpenStreetMap werden nicht mehr als Ort vorgeschlagen (z. B. „Fang &amp; Feld“), sondern nur Wahrzeichen/Gebäude oder sonst der Stadtteil (z. B. „HafenCity“)</li><li>Wurde eine Session an mehreren Orten aufgenommen, werden alle erkannten Orte mit Komma getrennt ins Ereignis-Feld eingetragen</li></ul></div>
+<h3>v8.49</h3><ul><li>Einstellungen → Import: neuer Bereich „📍 Gemerkte Orte“ — Orte umbenennen, Koordinaten und Radius ändern, löschen oder von Hand hinzufügen (Koordinaten wie „53.5398, 9.9865“ aus Karten-Apps lassen sich direkt ins Feld Breite einfügen); dort auch der Schalter fürs Online-Nachschlagen. Eingaben werden beim Speichern geprüft</li></ul></div>
     <p class="muted" style="font-size:14px">Ältere Versionen: in der App unter Hilfe → Was ist neu.</p>
   </section>
 
@@ -113,6 +113,6 @@
   </section>
 
 </main>
-<footer>MediaSync v9.50 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
+<footer>MediaSync v9.60 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
 </body>
 </html>
