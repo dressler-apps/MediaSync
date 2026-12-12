@@ -29,7 +29,7 @@
 </div></header>
 <main>
 
-  <p class="eyebrow">Anleitung · Version v9.81</p>
+  <p class="eyebrow">Anleitung · Version v9.90</p>
   <h1>Anleitung</h1>
   <p class="lead">Dieselbe Anleitung steht in der App unter Hilfe → Bedienungsanleitung (📖).</p>
   <div class="doc">
@@ -46,7 +46,7 @@
 <p>Pfade und Regeln kannst du danach in ⚙ Einstellungen anpassen.</p>
 <h4>Vorlage bearbeiten</h4><p>Klicke auf ✎ in der Vorlagen-Leiste. Der Dialog bietet:</p><ul><li>Umbenennen &amp; Speichern: nur den Namen ändern</li><li>↻ Mit aktuellen Einstellungen überschreiben: aktuelle Quellen/Ziele aus ⚙ Einstellungen werden in die Vorlage gespeichert</li><li>🗑 Löschen: Vorlage entfernen (nicht möglich wenn nur eine vorhanden)</li></ul>
 <h2 id="import">Import</h2>
-<h4>Quellen (QUELLEN → ZIELE)</h4><p>Der Bereich zeigt alle Quellen der aktiven Vorlage als Karten. ● grün = Quelle erreichbar, ● grau = nicht gefunden.</p>
+<h4>Quellen (QUELLEN → ZIELE)</h4><p>Oben stehen die angeschlossenen Quellen der aktiven Vorlage, alle anderen sind unter „▸ Weitere Quellen“ eingeklappt. Angeschlossene Quellen werden automatisch angehakt (iPhone nicht). Eingeklappte lassen sich aufklappen und von Hand anhaken. ● grün = Quelle erreichbar, ● grau = nicht gefunden.</p>
 <p>Quellen anlegen und Pfade konfigurieren: ⚙ Einstellungen → Import.</p>
 <h4>Globales Ziel</h4><p>Das globale Ziel ist der Basisordner für Quellen ohne eigenes Ziel. Im Feld 'Neuer Ordner' kannst du einen Unterordner angeben (z. B. '2026.04.25 Alpenflug') — MediaSync legt ihn automatisch an.</p>
 <h4>Datumsfilter</h4><p>Sessions — listet alle Aufnahmetage auf den gewählten Quellen mit Uhrzeit, Anzahl Fotos/Videos, Größe und erkanntem Ort (GPS). Kopiert werden die angehakten Sessions; standardmäßig ist die neueste vorausgewählt. Jede angehakte Session bekommt ihren eigenen Ordner: darunter klappen Datum (◀/▶, Standard = Aufnahmetag) und Ereignis auf, das mit dem erkannten Ort vorbelegt ist — weitere Orte stehen als Vorschläge daneben. Der Ordnername entsteht aus der Vorlage „Neuer Ordner“ (z. B. „&lt;datum&gt; &lt;ereignis&gt;“). Die Datum/Ereignis-Zeile im globalen Ziel gilt nur bei „Alle Dateien“. Ein Dreh über Mitternacht bleibt eine Session, solange zwischen den Aufnahmen weniger als 2 Stunden Pause liegen.</p>
@@ -72,6 +72,7 @@
 <h2 id="einstellungen">Einstellungen</h2>
 <h4>Einstellungen öffnen</h4><p>Klicke auf '⚙ Einstellungen' in der Titelleiste. Der Dialog hat zwei Tabs: Import (Quellen, Regeln) und Export (Ziele, Quellpfade).</p>
 <h3 id="quellen-konfigurieren">Quellen konfigurieren</h3>
+<h4>Gerät erkennen (mehrere Geräte, gleiche Kartenbezeichnung)</h4><p>Nutzen mehrere Kameras oder Drohnen Speicherkarten mit demselben Namen, legst du für jede eine eigene Quelle an: Karte einlegen, in den Einstellungen die Quelle aufklappen, „Gerät erkennen“ klicken und speichern. MediaSync liest das Modell aus den Aufnahmen (keine Datei auf der Karte nötig) und zeigt danach oben nur die passende Quelle. Eine Quelle ohne Gerät springt ein, wenn Aufnahmen eines anderen oder unbekannten Modells auf der Karte sind. ✕ entfernt die Zuordnung.</p>
 <h4>Quelle hinzufügen</h4><p>Im Tab 'Import' → '+ Quelle hinzufügen'. Name und Pfad zum DCIM-Ordner eingeben. Auf macOS sind externe Laufwerke unter /Volumes/... erreichbar.</p>
 <h4>Eigenes Ziel pro Quelle</h4><p>Jede Quelle kann ein eigenes Zielverzeichnis haben — unabhängig vom globalen Ziel im Import-Tab. Dazu im Import-Tab auf den blauen ✎-Button neben der Quelle klicken. Leer lassen = globales Ziel wird verwendet.</p>
 <h4>Datumsplatzhalter</h4><p>In 'Neuer Ordner' und im eigenen Zielverzeichnis einer Quelle kann der Platzhalter &lt;datum&gt; verwendet werden — wird beim Kopieren durch das im Import-Tab per ◀ Datum ▶-Stepper gewählte Datum ersetzt (Default: heute). Das Format von &lt;datum&gt; (z. B. '2026.08.30' vs. '2026-08-30') stellt man unter Einstellungen → 🗓 Datumsformat ein — gilt dann überall gleich. Einzelne Bestandteile &lt;yyyy&gt; &lt;mm&gt; &lt;tt&gt; sind zusätzlich verfügbar, z. B. für echte Ordnerebenen wie '/Archiv/&lt;yyyy&gt;/&lt;mm&gt;/'. Der Stepper wirkt auf beides: 'Neuer Ordner' und individuelle Ziele bleiben so immer synchron, auch wenn man z. B. wegen einer Aufnahme nach Mitternacht einen Tag zurückspringt.</p>
@@ -100,6 +101,6 @@
   </div>
 
 </main>
-<footer>MediaSync v9.81 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="../LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
+<footer>MediaSync v9.90 · © 2026 dressler-apps · Kostenlos, Weitergabe nur unverändert · <a href="../LIZENZ.txt">Lizenz</a> · Ortsnamen in der App: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · <a href="https://dressler-apps.github.io/">Weitere Programme</a></footer>
 </body>
 </html>
